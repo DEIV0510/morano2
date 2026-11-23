@@ -2,7 +2,7 @@
 export const SITE = {
   url: 'https://moranogruppo.com',
   nombre: 'Morano Gruppo',
-  lema: 'From Palm to the World.',
+  lema: 'From the Palm to the World.',
   descripcion:
     'Holding empresarial especializado en la producción, industrialización, envasado y comercialización internacional de aceites y grasas vegetales de palma.',
   direccion: 'Cra 1 C No. 22-58, Edificio Bahía Centro',
@@ -45,7 +45,7 @@ export const NAV = [
 ];
 
 export const HOME = {
-  heroTitulo: ['From Palm', 'to the World.'],
+  heroTitulo: ['From the Palm', 'to the World.'],
   heroTexto:
     'Holding empresarial especializado en la producción, industrialización, envasado y comercialización internacional de aceites y grasas vegetales de palma.',
   heroAmplia:
